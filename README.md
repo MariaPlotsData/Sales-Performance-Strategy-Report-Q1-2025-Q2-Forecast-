@@ -50,7 +50,7 @@ Rather than letting AI drive the analysis on its own, I decomposed the problem i
 
 ## 📊 1. Key Insights & Supply Chain / Unit-Economics Findings
 
-### Q1 2025 Regional Performance & Implied Unit Price (`ASP`)
+### Q1 2025 Regional Performance & Implied Unit Price/ Average Selling Price (`ASP`)
 
 | Performance Tier | Region | Total Sales ($1,000s) | Units Sold | Implied Price / Unit (`ASP`) | Profit Margin (%) | CSAT (1–10) |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: |
@@ -112,5 +112,5 @@ A core takeaway from **Step 2** of my prompt workflow is documenting what the da
 
 ## 🎯 Key Takeaways from This Exercise
 
-* **Prompting is an iterative diagnostic skill:** Bringing my own engineering instincts—asking *"what data is missing?"* before asking *"what strategy should we run?"*—prevented generic marketing advice and surfaced critical 3PL logistics and unit-price insights.
+* **Prompting is an iterative diagnostic skill:** Bringing my own engineering instincts—asking *"what data is missing?"* before asking *"what strategy should we run?"*—prevented generic marketing advice and surfaced critical Third Party Logistics (3PL) and unit-price insights.
 * **Human-in-the-loop critical thinking matters:** Explicitly separating working assumptions from verified facts—and documenting single-quarter data limits—keeps AI-assisted analysis grounded and trustworthy for decision-makers.
