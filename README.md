@@ -20,7 +20,7 @@ Rather than pasting a table into an AI tool and asking for a one-shot summary, I
 
 ## 💬 My 6-Step Prompt Engineering Workflow (Actual Prompts Used)
 
-Rather than letting AI drive the analysis on its own, I decomposed the problem into six sequential prompts—stating my own reasoning first and asking AI to structure, challenge, or refine it:
+I decomposed the problem into six sequential prompts, stating my own reasoning first and asking AI to structure, challenge, or refine it:
 
 ### Step 1 — Plain-English Baseline Exploration (Audience Adaptation)
 > *"Based on the sales performance table attached, can you give me an initial analysis—let's say I am not a sales analyst, just a regular person seeing the table. Please show me what obvious information the table is telling. Kindly make it simple and understandable even if I do not have a sales background."*
@@ -36,15 +36,15 @@ Rather than letting AI drive the analysis on its own, I decomposed the problem i
 
 ### Step 4 — Hypothesis-Driven Growth Levers (Explicitly Stating Assumptions)
 > *"Act as a sales analyst and strategist. Can you propose ways to improve sales with price adjustments, marketing campaigns, or new distribution channels? I know the currently available data is on a macro-level of Q1 2025, so for the meantime let's make explicit working assumptions since root causes are not yet available from stakeholders."*
-* **Why I asked this:** Because I don't come from a commercial sales background, I wanted to learn how analysts brainstorm practical levers (pricing, marketing, and logistics/distribution) when root-cause data isn't available yet—while keeping myself honest by explicitly labeling every idea as a working assumption rather than a proven fact.
+* **Why I asked this:** Because I don't come from a commercial sales background, I wanted to learn how analysts brainstorm practical levers (pricing, marketing, and logistics/distribution) when root-cause data isn't available yet, while keeping myself honest by explicitly labelling every idea as a working assumption rather than a proven fact.
 
 ### Step 5 — Multi-Turn Refinement: 3-Month Regional Action Plan
 > *"Act as a sales strategist and analyst. Based on the proposed ways to boost sales trends and growth opportunities, please suggest a concrete 3-month strategy plan per region (grouped into tiers), keeping our working assumptions in mind."*
-* **Why I asked this:** In my own thinking, fixing delivery or cost friction in struggling regions has to come *before* spending heavily on promotions. I used this follow-up prompt to organize those ideas into a logical, phased 90-day roadmap so each regional tier had realistic, step-by-step priorities.
+* **Why I asked this:** In my own thinking, fixing delivery or cost friction in struggling regions has to come *before* spending heavily on promotions. I used this follow up prompt to organize those ideas into a logical, phased 90-day roadmap so each regional tier had realistic, step-by-step priorities.
 
 ### Step 6 — AI-Assisted Q2 2025 Forecast & Visual Summaries
 > *"As a sales analyst, please prepare a Sales Forecast for Q2 2025 based on the trends and available data, considering our previous conversation regarding working assumptions, and support the recommendations with structured tables and visual summaries."*
-* **Why I asked this:** Once the qualitative action plan was clear, I wanted to see how an analyst translates operational improvements into concrete next-quarter targets—comparing a "business-as-usual" baseline against an improvement scenario—and check how structured tables and summary matrices make those trade-offs easier for decision-makers to grasp.
+* **Why I asked this:** Once the qualitative action plan was clear, I wanted to see how an analyst translates operational improvements into concrete next-quarter targets—comparing a "business-as-usual" baseline against an improvement scenario and check how structured tables and summary matrices make those trade-offs easier for decisionmakers to grasp.
 
 ---
 
