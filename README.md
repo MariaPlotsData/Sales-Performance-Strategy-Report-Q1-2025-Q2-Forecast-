@@ -1,7 +1,7 @@
 # 🤖 Week 1: AI-Assisted Regional Sales & Operations Analysis (Prompt Engineering)
 
 **Program:** Job Ready Data Analyst Bootcamp — Brave Analytics (Week 1: Prompt Engineering Module)  
-**AI & Verification Tools:** Google Gemini (Multi-Turn & Role-Based Prompting), Python (`pandas` for calculation verification)  
+**AI Tool Used:** Google Gemini (Multi-Turn & Role-Based Prompting)  
 **Skills Practiced:** Role Prompting, Task Decomposition, Data Limitation Discovery, Regional Tiering, Scenario Forecasting  
 **Dataset:** Q1 2025 Global Consumer Electronics Performance Summary (6 Regions, $6.30M Revenue, 44,000 Units)
 
@@ -11,12 +11,16 @@
 
 As an engineering professional transitioning into Data Analytics, this repository documents my **second Week 1 exercise** from the Brave Analytics Bootcamp.
 
-Rather than pasting a table into an AI tool and asking for a one-shot summary, I treated this assignment as an exercise in **structured, multi-turn prompting**—guiding the AI step-by-step from plain-English data exploration to identifying missing operational metrics, forming working hypotheses, and verifying Q2 scenario calculations in Python.
+Rather than pasting a table into an AI tool and asking for a one-shot summary, I treated this assignment as an exercise in **structured, multi-turn prompting**—bringing my own initial observations and engineering problem-solving instincts to each step, while using AI as a sounding board to test my thinking, uncover blind spots, and model Q2 scenario projections.
+
+### Raw Input Dataset (Q1 2025 Performance Table)
+<img width="908" height="451" alt="image" src="https://github.com/user-attachments/assets/c579de1c-8129-47dc-a8a4-7292c2a05749" />
 
 ---
+
 ## 💬 My 6-Step Prompt Engineering Workflow (Actual Prompts Used)
 
-Rather than letting AI drive the analysis on its own, I brought my own initial observations and engineering problem-solving instincts to each step—using structured prompts to test my thinking, fill blind spots, and organize the findings for non-technical stakeholders:
+Rather than letting AI drive the analysis on its own, I decomposed the problem into six sequential prompts—stating my own reasoning first and asking AI to structure, challenge, or refine it:
 
 ### Step 1 — Plain-English Baseline Exploration (Audience Adaptation)
 > *"Based on the sales performance table attached, can you give me an initial analysis—let's say I am not a sales analyst, just a regular person seeing the table. Please show me what obvious information the table is telling. Kindly make it simple and understandable even if I do not have a sales background."*
@@ -60,7 +64,7 @@ Rather than letting AI drive the analysis on its own, I brought my own initial o
 
 ### Diagnostic Takeaways (Operations & Commercial Lens)
 1. **The Unit-Price vs. Margin Paradox (Logistics Friction Signal):**  
-   Calculating Average Selling Price (`Q1_ASP = Sales / Units`) revealed a compelling operational pattern: **Africa ($200.00/unit)** and **Middle East ($171.43/unit)** pay the highest effective price per unit yet yield the lowest profit margins (**12%** and **15%**) and lowest customer satisfaction (**5.9** and **6.5**). Meanwhile, **Asia ($120.00/unit)** sells at the lowest unit price while earning the highest margin (**28%**) and highest CSAT (**8.5**). In consumer electronics, this points strongly toward **high cross-border freight costs, import duties, and long transit lead times** eroding margins in low-volume regions.
+   Looking at Average Selling Price (`Sales / Units`) revealed a compelling operational pattern: **Africa ($200.00/unit)** and **Middle East ($171.43/unit)** pay the highest effective price per unit yet yield the lowest profit margins (**12%** and **15%**) and lowest customer satisfaction (**5.9** and **6.5**). Meanwhile, **Asia ($120.00/unit)** sells at the lowest unit price while earning the highest margin (**28%**) and highest CSAT (**8.5**). In consumer electronics, this points strongly toward **high cross-border freight costs, import duties, and long transit lead times** eroding margins in low-volume regions.
 2. **Revenue & Volume Concentration:**  
    **71.4% of total Q1 revenue ($4.50M of $6.30M)** and **76.1% of unit volume (33,500 of 44,000 units)** come from the top three markets (Asia, North America, Europe).
 3. **CSAT Tracks Profitability Step-for-Step:**  
@@ -80,9 +84,9 @@ Rather than applying a one-size-fits-all playbook, regions were grouped into thr
 
 ---
 
-## 📈 3. Illustrative Q2 2025 Forecast Scenario (Verified in Python)
+## 📈 3. Illustrative Q2 2025 Forecast Scenario
 
-Using `pandas` to verify regional growth assumptions, the Q2 2025 scenario contrasts an **Organic Baseline (`+7.1%` revenue)** against a **Strategic Target (`+11.1%` revenue, `+16.7%` gross profit)** assuming 3PL fulfillment and bundling initiatives take hold:
+Based on the Q1 2025 baseline (`$6.30M` revenue, `$1.425M` gross profit), the AI-assisted Q2 2025 scenario contrasts an **Organic Baseline (`+7.1%` revenue)** against a **Strategic Target (`+11.1%` revenue, `+16.7%` gross profit)** assuming 3PL fulfillment and bundling initiatives take hold:
 
 | Region | Q1 Actual ($K) | Q1 Margin | Q2 Baseline ($K) | Q2 Target ($K) | Target Growth | Q2 Target Margin | Q2 Target Profit ($K) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -108,5 +112,5 @@ A core takeaway from **Step 2** of my prompt workflow is documenting what the da
 
 ## 🎯 Key Takeaways from This Exercise
 
-* **Prompting is an iterative diagnostic skill:** Asking *"what data is missing?"* before asking *"what strategy should we run?"* prevented generic marketing advice and surfaced critical 3PL logistics and unit-price insights.
-* **Verify AI math with code:** Running the Q1/Q2 assumptions through Python (`pandas`) ensured every regional subtotal, average selling price (`ASP`), and weighted margin reconciled cleanly.
+* **Prompting is an iterative diagnostic skill:** Bringing my own engineering instincts—asking *"what data is missing?"* before asking *"what strategy should we run?"*—prevented generic marketing advice and surfaced critical 3PL logistics and unit-price insights.
+* **Human-in-the-loop critical thinking matters:** Explicitly separating working assumptions from verified facts—and documenting single-quarter data limits—keeps AI-assisted analysis grounded and trustworthy for decision-makers.
