@@ -14,7 +14,7 @@ As an engineering professional transitioning into Data Analytics, this repositor
 Rather than pasting a table into an AI tool and asking for a one-shot summary, I treated this assignment as an exercise in **structured, multi-turn prompting**—bringing my own initial observations and engineering problem-solving instincts to each step, while using AI as a sounding board to test my thinking, uncover blind spots, and model Q2 scenario projections.
 
 ### Raw Input Dataset (Q1 2025 Performance Table)
-<img width="908" height="451" alt="image" src="https://github.com/user-attachments/assets/c579de1c-8129-47dc-a8a4-7292c2a05749" />
+<img width="908" height="451" alt="Sales-Performance-Strategy-Report-Q1-2025-Q2-Forecast" src="https://github.com/user-attachments/assets/dc01331d-282e-4159-a037-e9bd5bc02c7c" />
 
 ---
 
