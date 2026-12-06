@@ -14,30 +14,33 @@ As an engineering professional transitioning into Data Analytics, this repositor
 Rather than pasting a table into an AI tool and asking for a one-shot summary, I treated this assignment as an exercise in **structured, multi-turn prompting**—guiding the AI step-by-step from plain-English data exploration to identifying missing operational metrics, forming working hypotheses, and verifying Q2 scenario calculations in Python.
 
 ---
-
 ## 💬 My 6-Step Prompt Engineering Workflow (Actual Prompts Used)
 
-To keep the analysis grounded and easy for non-technical stakeholders to follow, I decomposed the problem into six sequential prompts:
+Rather than letting AI drive the analysis on its own, I brought my own initial observations and engineering problem-solving instincts to each step—using structured prompts to test my thinking, fill blind spots, and organize the findings for non-technical stakeholders:
 
 ### Step 1 — Plain-English Baseline Exploration (Audience Adaptation)
 > *"Based on the sales performance table attached, can you give me an initial analysis—let's say I am not a sales analyst, just a regular person seeing the table. Please show me what obvious information the table is telling. Kindly make it simple and understandable even if I do not have a sales background."*
-* **Why I asked this:** To establish a clear, jargon-free baseline of regional rankings before layering on complex assumptions.
+* **Why I asked this:** Before jumping into formulas or complex theories, I wanted to validate my own initial reading of the table—making sure I didn't miss obvious patterns and checking how clearly those patterns could be explained in plain language without sales jargon.
 
 ### Step 2 — Identifying Missing Stakeholder Data (Data Limitations First)
 > *"As a sales analyst creating a strategy to boost sales, profitability, and customer satisfaction based on the current data, what other metrics or information should I gather or request from stakeholders that is currently not available in the table before I start creating the strategy? The purpose is to know the exclusions or limitations of the currently available data."*
-* **Why I asked this:** Coming from an engineering background, I wanted to flag missing root-cause variables (COGS, shipping/customs fees, delivery lead times, defect rates, and product mix) *before* making recommendations.
+* **Why I asked this:** Coming from 18 years in engineering, my instinct is never to propose a fix without checking what inputs are missing. I suspected a 6-row summary table couldn't explain *why* margins and satisfaction dropped in certain regions, so I asked AI to help me list the exact operational and financial blind spots (such as COGS, freight/customs costs, lead times, and defect rates) that I would need to verify first.
 
 ### Step 3 — Regional Trend Classification (Performing vs. Needs Improvement)
 > *"As a sales analyst, please share your observations or insights regarding the sales and trends per region—which regions are performing well and which need improvement? Please make it sound educational and easily understood even by a non-salesperson."*
+* **Why I asked this:** Looking at the numbers, I noticed that revenue, profit margin, and customer satisfaction all moved together from top to bottom. I used this prompt to test whether grouping the regions into clear performance tiers made sense and to refine how I articulated the gap between strong engines and lagging markets.
 
 ### Step 4 — Hypothesis-Driven Growth Levers (Explicitly Stating Assumptions)
 > *"Act as a sales analyst and strategist. Can you propose ways to improve sales with price adjustments, marketing campaigns, or new distribution channels? I know the currently available data is on a macro-level of Q1 2025, so for the meantime let's make explicit working assumptions since root causes are not yet available from stakeholders."*
+* **Why I asked this:** Because I don't come from a commercial sales background, I wanted to learn how analysts brainstorm practical levers (pricing, marketing, and logistics/distribution) when root-cause data isn't available yet—while keeping myself honest by explicitly labeling every idea as a working assumption rather than a proven fact.
 
 ### Step 5 — Multi-Turn Refinement: 3-Month Regional Action Plan
 > *"Act as a sales strategist and analyst. Based on the proposed ways to boost sales trends and growth opportunities, please suggest a concrete 3-month strategy plan per region (grouped into tiers), keeping our working assumptions in mind."*
+* **Why I asked this:** In my own thinking, fixing delivery or cost friction in struggling regions has to come *before* spending heavily on promotions. I used this follow-up prompt to organize those ideas into a logical, phased 90-day roadmap so each regional tier had realistic, step-by-step priorities.
 
-### Step 6 — AI-Assisted Q2 2025 Forecast & Python Verification
+### Step 6 — AI-Assisted Q2 2025 Forecast & Visual Summaries
 > *"As a sales analyst, please prepare a Sales Forecast for Q2 2025 based on the trends and available data, considering our previous conversation regarding working assumptions, and support the recommendations with structured tables and visual summaries."*
+* **Why I asked this:** Once the qualitative action plan was clear, I wanted to see how an analyst translates operational improvements into concrete next-quarter targets—comparing a "business-as-usual" baseline against an improvement scenario—and check how structured tables and summary matrices make those trade-offs easier for decision-makers to grasp.
 
 ---
 
